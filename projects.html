@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Systems Engineering Projects | Monika B</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <style>
+        .project-matrix {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 32px;
+        }
+        .project-tags {
+            display: flex;
+            gap: 8px;
+            margin: 16px 0;
+            flex-wrap: wrap;
+        }
+        .tag {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 4px 12px;
+            border-radius: 12px;
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+            border: 1px solid var(--border-color);
+        }
+    </style>
+</head>
+<body>
+    <header class="header-glass">
+        <div class="container nav-wrapper">
+            <a href="index.html" class="logo-brand">MONIKA.B</a>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="skills.html" class="nav-link">Skills</a></li>
+                    <li><a href="projects.html" class="nav-link active">Projects</a></li>
+                    <li><a href="certifications.html" class="nav-link">Certifications</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content" class="container section" style="padding-top: 120px;">
+        <h2 class="hero-title" style="font-size: var(--step-5); margin-bottom: 48px;">Production Assemblies</h2>
+
+        <div class="project-matrix">
+            <article class="premium-card reveal-on-scroll">
+                <h3>IBM Granite Chatbot Integration</h3>
+                <p style="color: var(--text-muted); margin-top: 8px;">Cognitive AI orchestrator built during the official IBM Skills Hackathon framework.</p>
+                <div class="project-tags">
+                    <span class="tag">IBM Granite</span>
+                    <span class="tag">Vanilla JS</span>
+                    <span class="tag">API Context</span>
+                </div>
+                <div style="margin-top: 24px; display: flex; gap: 16px;">
+                    <a href="#" class="btn-premium btn-secondary" style="padding: 8px 16px;">Source</a>
+                    <a href="#" class="btn-premium btn-primary" style="padding: 8px 16px;">Live Core</a>
+                </div>
+            </article>
+
+            <article class="premium-card reveal-on-scroll">
+                <h3>Mini Power Bank Circuit System</h3>
+                <p style="color: var(--text-muted); margin-top: 8px;">Hardware schematic development and trace layout matrix configuration designed inside KiCad.</p>
+                <div class="project-tags">
+                    <span class="tag">KiCad</span>
+                    <span class="tag">Hardware Logic</span>
+                    <span class="tag">Power Management</span>
+                </div>
+                <div style="margin-top: 24px; display: flex; gap: 16px;">
+                    <a href="#" class="btn-premium btn-secondary" style="padding: 8px 16px;">Schematics</a>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <script src="js/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Gateway | Monika B</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+    <header class="header-glass">
+        <div class="container nav-wrapper">
+            <a href="index.html" class="logo-brand">MONIKA.B</a>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="skills.html" class="nav-link">Skills</a></li>
+                    <li><a href="projects.html" class="nav-link">Projects</a></li>
+                    <li><a href="certifications.html" class="nav-link">Certifications</a></li>
+                    <li><a href="contact.html" class="nav-link active">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content" class="container section" style="padding-top: 120px;">
+        <div style="max-width: 600px; margin: 0 auto;">
+            <h2 class="hero-title" style="font-size: var(--step-5); margin-bottom: 16px;">Initiate Evaluation</h2>
+            <p style="color: var(--text-secondary); margin-bottom: 32px;">Drop your connection details below. Form features native Client-Side evaluation before submittal execution.</p>
+            
+            <form id="contact-secure-form" novalidate>
+                <div class="form-group">
+                    <label for="usr-name" style="display:block; margin-bottom:8px; color:var(--text-secondary);">Full Name</label>
+                    <input type="text" id="usr-name" class="form-control" required>
+                    <span class="error-message" id="err-name">Identity token cannot be empty.</span>
+                </div>
+                <div class="form-group">
+                    <label for="usr-email" style="display:block; margin-bottom:8px; color:var(--text-secondary);">Secure Email Matrix Address</label>
+                    <input type="email" id="usr-email" class="form-control" required>
+                    <span class="error-message" id="err-email">Invalid routing structure signature.</span>
+                </div>
+                <div class="form-group">
+                    <label for="usr-msg" style="display:block; margin-bottom:8px; color:var(--text-secondary);">Payload Message Context</label>
+                    <textarea id="usr-msg" rows="5" class="form-control" required></textarea>
+                    <span class="error-message" id="err-msg">Data block length must exceed zero bytes.</span>
+                </div>
+                <button type="submit" class="btn-premium btn-primary" style="width: 100%;">Transmit Secure Packet</button>
+            </form>
+        </div>
+    </main>
+
+    <script src="js/app.js" defer></script>
+    <script src="js/validation.js" defer></script>
+</body>
+</html>
